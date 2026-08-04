@@ -1,10 +1,32 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>My AI Video Generator</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
   <h1>🎬 My AI Video Generator</h1>
-  <p>Welcome to my website.</p>
+
+  <input type="text" id="prompt" placeholder="Enter your video prompt">
+
+  <br><br>
+
+  <select>
+    <option>5 Seconds</option>
+    <option>10 Seconds</option>
+    <option>20 Seconds</option>
+    <option>30 Seconds</option>
+    <option>40 Seconds</option>
+    <option>50 Seconds</option>
+  </select>
+
+  <br><br>
+
+  <button onclick="generateVideo()">Generate Video</button>
+
+  <script src="script.js"></script>
 </body>
 </html>
